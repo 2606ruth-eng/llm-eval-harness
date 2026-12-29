@@ -1,0 +1,62 @@
+[
+  {
+    "question": "Only 40% of users complete their profile. How do you raise it to 60%?",
+    "human_score": 9,
+    "answer": "First I would segment the funnel by device and source to find where users drop. In one project I surveyed users who abandoned signup and learned the value was unclear, so I tested showing the benefit before asking for details. Completion increased from 40% to 57% in the experiment, with a guardrail on answer quality. I learned that friction is often a value problem, not a form problem."
+  },
+  {
+    "question": "Only 40% of users complete their profile. How do you raise it to 60%?",
+    "human_score": 3,
+    "answer": "I would make the profile page nicer and add reminders. Users like good design, so more of them would probably finish. Maybe give points for completing it."
+  },
+  {
+    "question": "Tell me about a product decision you made with data.",
+    "human_score": 8.5,
+    "answer": "When I led product for a marketplace, I analyzed our funnel and interviewed 18 users. Most feared fraud, almost none cared about fees. Because of that metric, I prioritized verification over pricing. Handling time decreased from 8 to 5 minutes and trust complaints improved. Next time I would test willingness to pay earlier."
+  },
+  {
+    "question": "Tell me about a product decision you made with data.",
+    "human_score": 2.5,
+    "answer": "I like using data. In my team we looked at numbers and made good decisions together. Data is very important for product managers."
+  },
+  {
+    "question": "How do you measure whether a feature works?",
+    "human_score": 8,
+    "answer": "First I define one primary metric and one guardrail metric before launch. For example, when we tested a new onboarding flow for students, I measured conversion and retention in an experiment. Conversion increased by 12% and retention did not drop, so we shipped. I learned to decide the kill criterion in advance."
+  },
+  {
+    "question": "How do you measure whether a feature works?",
+    "human_score": 4,
+    "answer": "I would check if users like it and look at the numbers after release. If engagement goes up, the feature works. Feedback from customers is also useful."
+  },
+  {
+    "question": "Describe a failure.",
+    "human_score": 7.5,
+    "answer": "We built supply and demand in parallel for a marketplace and got signups but no completed transactions. I analyzed unit economics and found each sale left almost no margin, so I decided to pivot to a partner model. I learned interest is not traction; the metric that matters is a completed payment."
+  },
+  {
+    "question": "Describe a failure.",
+    "human_score": 3,
+    "answer": "Once a project did not go well because the team was busy. We worked harder and eventually finished. It taught me teamwork is important."
+  },
+  {
+    "question": "Why product management?",
+    "human_score": 7,
+    "answer": "I study business and computer science, and when I built a platform for customers I enjoyed the questions in between: what to build, for whom, and how to measure it. I interviewed users, prioritized features, and watched conversion move. That mix is the work I want."
+  },
+  {
+    "question": "Why product management?",
+    "human_score": 2,
+    "answer": "Product management is a popular and prestigious field with good salaries. I am a people person and I like technology, so I think I would be good at it."
+  },
+  {
+    "question": "How would you improve a product you use?",
+    "human_score": 8,
+    "answer": "In one project I surveyed 14 students about a discounts app. Recall was high but only a third redeemed twice, and NPS was negative. Because awareness was not the problem, I designed a test around recurring everyday savings and measured repeat redemption as the primary metric, with a target increase of 10 percentage points."
+  },
+  {
+    "question": "How would you improve a product you use?",
+    "human_score": 3.5,
+    "answer": "I use many apps. I would improve the design, make it faster, and add AI features because AI is the future. Users would like it more."
+  }
+]
